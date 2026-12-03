@@ -113,8 +113,8 @@ mavenPublishing {
         }
 
         scm {
-            connection.set("scm:git:git://${ProjectConfiguration.KMPFirebase.Maven.gitUrl}")
-            developerConnection.set("scm:git:ssh://${ProjectConfiguration.KMPFirebase.Maven.gitUrl}")
+            connection.set("scm:git:https://${ProjectConfiguration.KMPFirebase.Maven.gitUrl}")
+            developerConnection.set("scm:git:ssh://git@${ProjectConfiguration.KMPFirebase.Maven.gitUrl}")
             url.set(ProjectConfiguration.KMPFirebase.Maven.packageUrl)
         }
     }

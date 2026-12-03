@@ -20,7 +20,7 @@ object ProjectConfiguration {
             const val group = "io.github.tweener"
             const val artifactId = "kmp-firebase"
             const val packageUrl = "https://github.com/Tweener/KMPFirebase"
-            const val gitUrl = "github.com:Tweener/KMPFirebase.git"
+            const val gitUrl = "github.com/Tweener/KMPFirebase.git"
 
             object Developer {
                 const val id = "Tweener"
